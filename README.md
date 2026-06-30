@@ -218,10 +218,6 @@ Request không có header Authorization
 
 **File mã ERD:** `docs/erd_diagram.mmd`
 
-Để render sơ đồ ERD, sử dụng một trong các cách sau:
-- **Mermaid Live Editor:** Truy cập https://mermaid.live, paste nội dung file `erd_diagram.mmd` vào editor
-- **VS Code:** Cài extension "Mermaid Preview", mở file `.mmd` và preview
-- **GitHub:** GitHub tự động render Mermaid trong file markdown
 
 **Các quan hệ chính trong ERD:**
 
